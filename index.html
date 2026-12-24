@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lovey Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="start">
+  <h1 class="glow">LOVEY</h1>
+  <button id="astraeBtn">ASTRAE</button>
+  <button id="cryonBtn">CRYON</button>
+</div>
+
+<div id="join" hidden>
+  <h2 id="codeDisplay"></h2>
+  <input id="codeInput" placeholder="Enter Code">
+  <button id="enterBtn">Enter Chat</button>
+  <p id="error"></p>
+</div>
+
+<div id="chat" hidden>
+  <div id="top">
+    <span id="typing"></span>
+    <button onclick="clearChat()">🗑</button>
+  </div>
+
+  <div id="messages"></div>
+
+  <div id="emojiBox">
+    😀 😍 😂 🥺 😘 😎 😭 ❤️ 🔥 👍 🎉
+  </div>
+
+  <div id="inputBar">
+    <input id="msg" placeholder="Type a message">
+    <button id="sendBtn">➤</button>
+    <input type="file" id="imgInput" hidden>
+    <button id="imgBtn">📷</button>
+    <button id="voiceBtn">🎤</button>
+  </div>
+</div>
+
+<script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+<script src="script.js" defer></script>
+</body>
+</html>

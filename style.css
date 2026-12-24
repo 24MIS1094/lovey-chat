@@ -1,0 +1,101 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  height: 100vh;
+  background: radial-gradient(circle at top, #1b2735, #090a0f);
+  font-family: "Segoe UI", sans-serif;
+  color: #fff;
+}
+
+#start, #join {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.glow {
+  font-size: 72px;
+  animation: glow 4s infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 10px #aaa; }
+  to { text-shadow: 0 0 30px #fff; }
+}
+
+button {
+  margin: 10px;
+  padding: 14px 36px;
+  font-size: 18px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(135deg, #5f9cff, #9b5cff);
+  color: white;
+}
+
+#chat {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+#top {
+  padding: 12px;
+  background: rgba(0,0,0,.4);
+}
+
+#messages {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+}
+
+.msg {
+  max-width: 65%;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 16px;
+}
+
+.me {
+  margin-left: auto;
+  background: linear-gradient(135deg, #5f9cff, #9b5cff);
+}
+
+.other {
+  margin-right: auto;
+  background: rgba(255,255,255,.15);
+}
+
+#emojiBox {
+  text-align: center;
+  font-size: 22px;
+}
+
+#inputBar {
+  display: flex;
+  gap: 8px;
+  padding: 12px;
+  background: rgba(0,0,0,.5);
+}
+
+#msg {
+  flex: 1;
+  padding: 12px;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+}
+
+img.msg {
+  max-width: 200px;
+  border-radius: 12px;
+}
+
+audio.msg {
+  width: 220px;
+}
